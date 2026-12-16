@@ -1,0 +1,73 @@
+#include<stdlib.h>
+#include<stdio.h>
+int main()
+{
+int*p=calloc(5,sizeof(int));
+for(int i=0;i<5;i++)
+  {
+  p[i]=3+i;
+  }
+  int*q=realloc(p,8*sizeof(int));
+  if(q==NULL)
+    {
+     free(p);
+    return 1;
+    }
+  p=q;
+  for(int j=5;j<=7;j++)
+    {
+    p[j]=j*3;
+    }
+    for(int i=0;i<8;i++)
+    {
+        printf("%d",p[i]);
+    }
+    
+    free(p);
+
+    return 0;
+    
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
