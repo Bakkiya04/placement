@@ -1,10 +1,14 @@
 #include<stdio.h>
 int main()
 {
-  float c,f;
-  printf("Enter celsius:");
-  scanf("%f",&c);  
-  f=(c*9/5)+32;
-  printf("fahrenheit=%.2f",f);
-  return 0;
+int r,c;
+for(r=1;r<=3;r++)
+{
+for(c=1;c<=4;c++)
+{
+printf("*");
+}
+printf("\n");
+}
+return 0;
 }
